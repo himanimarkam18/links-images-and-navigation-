@@ -1,0 +1,22 @@
+<!doctype html>
+<html> 
+<head>
+<title> links, images & navigation </title>
+</head>
+<body>
+<h2> my first link</h2>
+<a href="https://sitnagpur.edu.in">Sit, Nagpur</a>
+
+<h2> my first image </h2>
+<img src="https://scrolldroll.com/wp-content/uploads/2021/10/Salman-Khan-Crying-Meme-Template-on-Tere-Naam-Viral-indian-meme-templates-from-2021.jpeg">
+<h2 . navigation </h2>
+<a href="#Sitnagpur">sitnagpur</a>
+<a href="#aboutsit">about</a>
+<a href="#contact">contact</a>
+<a href="#inden.html">home</a>
+
+<section id= "sitnagpur">
+<p>1<br><br>2<br><br>4<br><br></p>
+</section>
+</body>
+</html>
